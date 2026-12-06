@@ -1,4 +1,4 @@
-![My Banner](./banner.png)
+![My Banner](./Wallpaper.png)
 # Hi, I'm Pulrinphat! 👋
 
 ### Information and Network Engineering Student
