@@ -1,4 +1,4 @@
-![My Banner](./Wallpaper.jpg)
+![GitHub Banner](./banner.png)
 # Hi, I'm Pulrinphat! 👋
 
 ### Information and Network Engineering Student
